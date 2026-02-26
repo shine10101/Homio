@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(docker run:*)",
+      "Bash(python:*)",
+      "Bash(curl -s \"http://localhost:8123/api/lovelace/config/dashboard-homio\" -H \"Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiI1YzM5MGFlMGYxM2U0MGVlYWI2NjRkZjlkZDg1ZWNiNyIsImlhdCI6MTc3MjEyNTk0MiwiZXhwIjoyMDg3NDg1OTQyfQ.9T3D5zVMeNOzAiOo1I5r9xfyxU44AhnVXmI14VOd0wc\")",
+      "Bash(curl -s \"http://localhost:8123/api/lovelace/config\" -H \"Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiI1YzM5MGFlMGYxM2U0MGVlYWI2NjRkZjlkZDg1ZWNiNyIsImlhdCI6MTc3MjEyNTk0MiwiZXhwIjoyMDg3NDg1OTQyfQ.9T3D5zVMeNOzAiOo1I5r9xfyxU44AhnVXmI14VOd0wc\")",
+      "Bash(unzip -l homio_icons.zip)"
+    ]
+  }
+}
